@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Portfolio of Rudraksh Amar — Aspiring ML Engineer &amp; Web Developer." name="description"/>
+  <meta content="Rudraksh Amar" name="author"/>
+  <meta content="#0d1117" name="theme-color"/>
+  <link href="favicon.ico" rel="icon" type="image/x-icon"/>
+  <title>
+   Rudraksh Amar — Portfolio
+  </title>
+  <style>
+   :root { --bg:#0d1117; --card:#161b22; --text:#e6edf3; --muted:#9da7b3; --accent:#58a6ff; }
+    html,body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    a { color:var(--accent); }
+    header, main, footer { max-width:1100px; margin:auto; padding:1rem; }
+    header { display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+    nav ul { list-style:none; display:flex; gap:1rem; padding:0; margin:0; }
+    nav a { padding:.4rem .6rem; border-radius:.5rem; }
+    nav a[aria-current="page"] { background:var(--card); }
+    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+    section { margin-block:2rem; }
+    .hero { display:grid; grid-template-columns:1fr; gap:1rem; text-align:center; padding:2rem 0; }
+    .hero h1 { font-size:2rem; margin:.2rem 0; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1rem; }
+    .card { background:var(--card); padding:1rem; border-radius:1rem; }
+    figure { margin:0; }
+    figure img { width:180px; height:180px; border-radius:50%; object-fit:cover; }
+    .about { display:grid; grid-template-columns:180px 1fr; gap:1rem; }
+    @media (max-width:800px) { .about { grid-template-columns:1fr; text-align:center; } figure { justify-self:center; } }
+    footer { border-top:1px solid #202938; color:var(--muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:.75rem; }
+  </style>
+ </head>
+ <body>
+  <a class="sr-only" href="#main">
+   Skip to main content
+  </a>
+  <header>
+   <div aria-label="Rudraksh Amar logo and title" class="brand" role="img">
+    <strong>
+     RA
+    </strong>
+    — Portfolio
+   </div>
+   <nav aria-label="Primary">
+    <ul>
+     <li>
+      <a aria-current="page" href="#home">
+       Home
+      </a>
+     </li>
+     <li>
+      <a href="#about">
+       About
+      </a>
+     </li>
+     <li>
+      <a href="#projects">
+       Projects
+      </a>
+     </li>
+     <li>
+      <a href="#contact">
+       Contact
+      </a>
+     </li>
+    </ul>
+   </nav>
+  </header>
+  <main id="main">
+   <!-- Hero -->
+   <section aria-labelledby="hero-title" class="hero" id="home">
+    <div>
+     <h1 id="hero-title">
+      Rudraksh Amar
+     </h1>
+     <p>
+      <em>
+       Aspiring ML Engineer &amp; Web Developer
+      </em>
+     </p>
+     <p>
+      Building intelligent solutions with code and creativity. Transforming ideas into scalable applications through Machine Learning and Full‑Stack Development.
+     </p>
+     <p>
+      <a href="#projects">
+       Explore my work
+      </a>
+     </p>
+    </div>
+   </section>
+   <!-- About -->
+   <section aria-labelledby="about-title" id="about">
+    <h2 id="about-title">
+     About Me
+    </h2>
+    <div class="about">
+     <figure>
+      <img alt="Professional headshot of Rudraksh Amar against a neutral background" src="https://via.placeholder.com/360x360.png?text=Professional+Photo"/>
+      <figcaption class="sr-only">
+       Professional photo
+      </figcaption>
+     </figure>
+     <article aria-label="Bio and skills">
+      <p>
+       I am an Electrical Engineering student at Delhi Technological University with a focus on Machine Learning and Web Development. I build end‑to‑end ML pipelines, create scalable web apps, and solve problems through data‑driven approaches.
+      </p>
+      <p>
+       Top 5% of class (Department Rank 4). Experienced in deploying ML models and building responsive frontends. Special interests include Digital Signal Processing and Computer Vision.
+      </p>
+      <aside aria-label="Technical skills" class="card">
+       <h3 style="margin-top:0">
+        Skills
+       </h3>
+       <ul>
+        <li>
+         <strong>
+          Programming:
+         </strong>
+         Python, C++, JavaScript, HTML/CSS
+        </li>
+        <li>
+         <strong>
+          Frontend:
+         </strong>
+         React
+        </li>
+        <li>
+         <strong>
+          ML &amp; AI:
+         </strong>
+         Scikit‑learn, TensorFlow, PyTorch, XGBoost, Deep Learning
+        </li>
+        <li>
+         <strong>
+          Data:
+         </strong>
+         Pandas, NumPy, Matplotlib, Seaborn, Feature Engineering
+        </li>
+        <li>
+         <strong>
+          Tools:
+         </strong>
+         SQL, Git, Flask, Streamlit
+        </li>
+       </ul>
+      </aside>
+     </article>
+    </div>
+   </section>
+   <!-- Projects -->
+   <section aria-labelledby="projects-title" id="projects">
+    <h2 id="projects-title">
+     Projects
+    </h2>
+    <div class="grid">
+     <article aria-labelledby="proj1-title" class="card">
+      <h3 id="proj1-title">
+       Student Performance Prediction
+      </h3>
+      <p>
+       End‑to‑end ML pipeline to predict student grades, featuring robust preprocessing and model evaluation.
+      </p>
+      <h4>
+       Technologies
+      </h4>
+      <ul>
+       <li>
+        Python
+       </li>
+       <li>
+        Scikit‑learn
+       </li>
+       <li>
+        Pandas
+       </li>
+       <li>
+        Flask
+       </li>
+       <li>
+        HTML/CSS
+       </li>
+      </ul>
+     </article>
+     <article aria-labelledby="proj2-title" class="card">
+      <h3 id="proj2-title">
+       Pneumonia Detection from Chest X‑rays
+      </h3>
+      <p>
+       Custom CNN using TensorFlow/Keras for medical image classification with high validation accuracy.
+      </p>
+      <h4>
+       Technologies
+      </h4>
+      <ul>
+       <li>
+        Python
+       </li>
+       <li>
+        TensorFlow
+       </li>
+       <li>
+        Keras
+       </li>
+       <li>
+        OpenCV
+       </li>
+       <li>
+        Streamlit
+       </li>
+      </ul>
+     </article>
+     <article aria-labelledby="proj3-title" class="card">
+      <h3 id="proj3-title">
+       Customer Segmentation using K‑Means
+      </h3>
+      <p>
+       Unsupervised learning solution for customer behavior analysis and targeted marketing insights.
+      </p>
+      <h4>
+       Technologies
+      </h4>
+      <ul>
+       <li>
+        Python
+       </li>
+       <li>
+        Scikit‑learn
+       </li>
+       <li>
+        Pandas
+       </li>
+       <li>
+        Matplotlib
+       </li>
+       <li>
+        Seaborn
+       </li>
+      </ul>
+     </article>
+    </div>
+   </section>
+   <!-- Education -->
+   <section aria-labelledby="education-title" id="education">
+    <h2 id="education-title">
+     Education
+    </h2>
+    <ol>
+     <li>
+      <article>
+       <h3>
+        B.Tech in Electrical Engineering
+       </h3>
+       <p>
+        Delhi Technological University —
+        <time datetime="2024">
+         2024
+        </time>
+        –
+        <time datetime="2027">
+         2027
+        </time>
+        (Expected)
+       </p>
+      </article>
+     </li>
+     <li>
+      <article>
+       <h3>
+        Minor in Computer Science and Engineering
+       </h3>
+       <p>
+        IIT Mandi —
+        <time datetime="2024">
+         2024
+        </time>
+        –
+        <time datetime="2025">
+         2025
+        </time>
+       </p>
+      </article>
+     </li>
+     <li>
+      <article>
+       <h3>
+        High School Diploma
+       </h3>
+       <p>
+        Bluebells School International —
+        <time datetime="2022">
+         2022
+        </time>
+       </p>
+      </article>
+     </li>
+    </ol>
+   </section>
+   <!-- Contact -->
+   <section aria-labelledby="contact-title" id="contact">
+    <h2 id="contact-title">
+     Contact
+    </h2>
+    <ul>
+     <li>
+      Email:
+      <a href="mailto:rudypersonal9599@gmail.com">
+       rudypersonal9599@gmail.com
+      </a>
+     </li>
+     <li>
+      Phone:
+      <a href="tel:+919599322270">
+       +91 9599322270
+      </a>
+     </li>
+     <li>
+      Location: Delhi, India
+     </li>
+     <li>
+      Availability: Open to internships and entry‑level positions
+     </li>
+    </ul>
+    <h3>
+     Social
+    </h3>
+    <ul>
+     <li>
+      <a href="https://github.com/placeholder">
+       Visit my GitHub profile
+      </a>
+     </li>
+     <li>
+      <a href="https://www.linkedin.com/in/placeholder/">
+       Connect with me on LinkedIn
+      </a>
+     </li>
+     <li>
+      <a href="https://x.com/placeholder">
+       Follow my updates on X
+      </a>
+     </li>
+    </ul>
+   </section>
+  </main>
+  <footer aria-label="Site footer">
+   <p>
+    ©
+    <time datetime="2025">
+     2025
+    </time>
+    Rudraksh Amar. All rights reserved.
+   </p>
+   <nav aria-label="Footer navigation">
+    <ul style="list-style:none; display:flex; gap:1rem; padding:0; margin:0;">
+     <li>
+      <a href="#home">
+       Back to Home
+      </a>
+     </li>
+     <li>
+      <a href="#about">
+       About Section
+      </a>
+     </li>
+     <li>
+      <a href="#projects">
+       Projects Section
+      </a>
+     </li>
+     <li>
+      <a href="#contact">
+       Contact Section
+      </a>
+     </li>
+    </ul>
+   </nav>
+  </footer>
+ </body>
+</html>

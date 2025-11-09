@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Course Registration Form for Online Learning Platform">
+  <meta name="author" content="Rudraksh Amar">
+  <title>Course Registration Form</title>
+  <style>
+    :root { --bg:#f5f6f7; --accent:#0077cc; --text:#222; --border:#ccc; }
+    body { font-family:Arial, Helvetica, sans-serif; background:var(--bg); color:var(--text); margin:0; padding:0; }
+    main { max-width:800px; margin:2rem auto; background:#fff; padding:2rem; border-radius:1rem; box-shadow:0 0 10px rgba(0,0,0,0.1); }
+    h1, h2 { color:var(--accent); }
+    fieldset { border:1px solid var(--border); border-radius:.5rem; padding:1rem 1.5rem; margin-bottom:1.5rem; }
+    legend { font-weight:bold; color:var(--accent); }
+    label { display:block; margin-top:.8rem; font-weight:600; }
+    input, select, textarea { width:100%; padding:.5rem; border:1px solid var(--border); border-radius:.3rem; font-size:1rem; }
+    input[type=radio], input[type=checkbox] { width:auto; margin-right:.4rem; }
+    input[type=range] { width:100%; }
+    .inline-group { display:flex; flex-wrap:wrap; gap:1rem; }
+    .actions { text-align:center; margin-top:1.5rem; }
+    button { background:var(--accent); color:#fff; border:none; padding:.75rem 1.5rem; border-radius:.4rem; cursor:pointer; font-size:1rem; }
+    button[type=reset] { background:#777; margin-left:.5rem; }
+    footer { text-align:center; padding:1rem; font-size:.9rem; color:#555; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Online Course Registration Form</h1>
+    <form action="/submit-registration" method="POST" enctype="multipart/form-data">
+      
+      <fieldset>
+        <legend>Personal Information</legend>
+        
+        <label for="fullname">Full Name<span style="color:red">*</span></label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+        
+        <label for="email">Email Address<span style="color:red">*</span></label>
+        <input type="email" id="email" name="email" placeholder="example@domain.com" required>
+        
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="+91 9876543210" pattern="[0-9+ ](10, 15)">
+        
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" name="dob" max="2015-12-31" min="1925-01-01">
+        
+        <label for="profile">Profile Picture Upload</label>
+        <input type="file" id="profile" name="profile" accept="image/*">
+      </fieldset>
+      
+      <fieldset>
+        <legend>Academic Background</legend>
+        
+        <label for="education">Current Education Level</label>
+        <select id="education" name="education">
+          <option value="">-- Select Education Level --</option>
+          <option value="highschool">High School</option>
+          <option value="bachelors">Bachelor's</option>
+          <option value="masters">Master's</option>
+          <option value="phd">PhD</option>
+        </select>
+        
+        <label for="field">Field of Study</label>
+        <input type="text" id="field" name="field" placeholder="e.g. Computer Science, Electrical Engineering">
+        
+        <label for="experience">Years of Experience in Programming</label>
+        <input type="number" id="experience" name="experience" min="0" max="20" value="0">
+      </fieldset>
+      
+      <fieldset>
+        <legend>Course Preferences</legend>
+        
+        <label>Preferred Learning Mode</label>
+        <div class="inline-group">
+          <label><input type="radio" name="mode" value="online" required> Online</label>
+          <label><input type="radio" name="mode" value="offline"> Offline</label>
+          <label><input type="radio" name="mode" value="hybrid"> Hybrid</label>
+        </div>
+        
+        <label>Course Categories</label>
+        <div class="inline-group">
+          <label><input type="checkbox" name="category" value="webdev"> Web Development</label>
+          <label><input type="checkbox" name="category" value="mobile"> Mobile App Development</label>
+          <label><input type="checkbox" name="category" value="datasci"> Data Science</label>
+          <label><input type="checkbox" name="category" value="ai_ml"> AI/ML</label>
+          <label><input type="checkbox" name="category" value="devops"> DevOps</label>
+        </div>
+        
+        <label>Preferred Schedule</label>
+        <div class="inline-group">
+          <label><input type="radio" name="schedule" value="weekdays" required> Weekdays</label>
+          <label><input type="radio" name="schedule" value="weekends"> Weekends</label>
+          <label><input type="radio" name="schedule" value="flexible"> Flexible</label>
+        </div>
+      </fieldset>
+      
+      <fieldset>
+        <legend>Additional Information</legend>
+        
+        <label for="level">Programming Experience Level (1–10)</label>
+        <input type="range" id="level" name="level" min="1" max="10" value="5">
+        
+        <label for="comments">Special Requirements or Comments</label>
+        <textarea id="comments" name="comments" rows="4" placeholder="Enter any special requirements..."></textarea>
+        
+        <label>Preferred Contact Method</label>
+        <div class="inline-group">
+          <label><input type="radio" name="contact_method" value="email" required> Email</label>
+          <label><input type="radio" name="contact_method" value="phone"> Phone</label>
+          <label><input type="radio" name="contact_method" value="sms"> SMS</label>
+        </div>
+      </fieldset>
+      
+      <fieldset>
+        <legend>Terms and Conditions</legend>
+        <label><input type="checkbox" name="agree" required> I agree to the <a href="#">Terms and Conditions</a></label><br>
+        <label><input type="checkbox" name="newsletter"> I want to receive newsletters and updates</label>
+      </fieldset>
+      
+      <div class="actions">
+        <button type="submit">Submit Registration</button>
+        <button type="reset">Reset Form</button>
+      </div>
+    </form>
+  </main>
+  <footer>
+    &copy; 2025 Online Learning Platform — All Rights Reserved.
+  </footer>
+</body>
+</html>
